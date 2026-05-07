@@ -1,1 +1,3 @@
-console.log('Hello from dummy-project!');
+const { greet } = require('./greet');
+
+console.log(greet('World'));
